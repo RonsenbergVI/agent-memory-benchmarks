@@ -39,7 +39,7 @@ from amb.agent.toolset import SearchToolset
 from amb.base import Memory
 from src.memory import FraiseMemory
 
-# condensed from the fraise v0.3.7 FQL docs (docs/query-language), recall only
+# condensed from the fraise v0.4.4 FQL docs (docs/query-language), recall only
 FQL_SPEC = """\
 You search this conversation's memory with the `query` tool, which runs one \
 Fraise Query Language (FQL) recall. Each stored fact is one conversation \
@@ -73,8 +73,8 @@ under it through the graph, and a match filed elsewhere still counts. Alone, \
 anchors seed the search with the facts filed under them. An entity is a \
 person or thing a message mentions, e.g. a speaker's name.
 - Reserved words are syntax wherever a term can stand: recall, remember, \
-forget, update, explain, describe, topic, entity, since, until, top, depth, \
-vec. Quote one to search for it ('top'). After a field's ':' a reserved \
+when, forget, update, explain, describe, topic, entity, since, until, top, \
+depth, said, occurred, vec. Quote one to search for it ('top'). After a field's ':' a reserved \
 word is ordinary data (entity:top). Syntax is lower case.
 - A bare word is letters and digits only; anything else (spaces, hyphens, \
 punctuation, apostrophes) needs quotes: 'new york', 'machine-learning'. A \
@@ -87,9 +87,9 @@ entities that concentrate the matches pull in facts filed under them; 2 \
 admits them at their fair share, for maximum recall. An anchor you name \
 always lifts, so a recall with terms and an anchor runs at depth 1 at least \
 (a written depth:0 warns). Omit it for the default.
-- since/until filter by when a fact was stored. Every fact here was stored \
-at ingestion, not when it was said, so they cannot narrow by conversation \
-date; search for dates as terms instead.
+- since/until filter by when a fact happened. No fact here carries a time of \
+its own, so each happened when it was stored, at ingestion: they cannot \
+narrow by conversation date; search for dates as terms instead.
 
 Examples:
     recall 'when did Anna start her pottery class'

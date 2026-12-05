@@ -1667,19 +1667,19 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "amb", editable = "." },
-    { name = "fraise-sdk", specifier = ">=0.3.1,<0.4" },
+    { name = "fraise-sdk", specifier = ">=0.4.1,<0.5" },
 ]
 
 [[package]]
 name = "fraise-sdk"
-version = "0.3.1"
+version = "0.4.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/41/57/41712a3cabeafd17991c56697e816907a27374cb95e88e08b6b81e98f830/fraise_sdk-0.3.1.tar.gz", hash = "sha256:95b63aacc69e0681f1da2d33244f398eb862357bc82184a0402be7e2cbf3ef56", size = 29929, upload-time = "2026-11-05T09:52:45.397Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b9/c1/004787318df19a23ce26e33dab58af2bf389d4cba2cabebb9759083a3ae2/fraise_sdk-0.4.1.tar.gz", hash = "sha256:cd4de54f63caea3ace57e4fd15d52a55a8b07a06d093a9db6f905bfd15f610a6", size = 43931, upload-time = "2026-11-26T14:56:10.857Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c9/f4/1a5e40f8421a77ac8ae48b4e8094c02484c801fa2d51f1e840384499ac10/fraise_sdk-0.3.1-py3-none-any.whl", hash = "sha256:5693cf10f090587994072ff7d6009e62b4640dab12e89e84477ecddb3959f229", size = 46365, upload-time = "2026-11-05T09:52:44.435Z" },
+    { url = "https://files.pythonhosted.org/packages/c1/4c/d29733c9161ed0affe0199b376be8c217397b933cecc3e21d717e11ea5eb/fraise_sdk-0.4.1-py3-none-any.whl", hash = "sha256:20241cc19085bd63cc4a2ea1757cae65f765da97085ee451fc2df5cbf5a4b4f7", size = 62099, upload-time = "2026-11-26T14:56:09.877Z" },
 ]
 
 [[package]]
