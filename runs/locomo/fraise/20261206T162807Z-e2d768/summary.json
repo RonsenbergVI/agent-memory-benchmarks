@@ -1,0 +1,146 @@
+{
+  "run_id": "20261206T162807Z-e2d768",
+  "system": "fraise",
+  "system_version": "0.4.4",
+  "dataset": "locomo",
+  "variant": null,
+  "k": 5,
+  "model": "anthropic:claude-haiku-5-5",
+  "judge_model": "anthropic:claude-haiku-5-5",
+  "num_samples": 10,
+  "num_questions": 1986,
+  "ingestion_model": "anthropic:claude-haiku-5-5",
+  "embedding_model": "openai:text-embedding-3-small",
+  "workers": 3,
+  "ingest": {
+    "total_s": 9312.365225219,
+    "total_turns": 5882,
+    "total_sessions": 272
+  },
+  "conversation": {
+    "total_s": 5714.961654249001
+  },
+  "hits_per_query": 11.812688821752266,
+  "judge_accuracy": 0.6861219195849546,
+  "attribution": {
+    "correct": 0.6495448634590377,
+    "agent_fault": 0.1976592977893368,
+    "memory_fault": 0.11638491547464239,
+    "correct_despite_miss": 0.036410923276983094,
+    "found": 0.8472041612483745,
+    "missed": 0.1527958387516255,
+    "correct_when_found": 0.7666922486569455,
+    "correct_when_missed": 0.23829787234042554,
+    "lift": 0.44765791439559527,
+    "n": 1538
+  },
+  "memory_lift": 0.44765791439559527,
+  "search_latency": {
+    "p50_s": 0.415697481000052,
+    "p95_s": 0.975565729999289,
+    "p99_s": 1.7736553549993914
+  },
+  "answer_latency": {
+    "p50_s": 2.4384282440005336,
+    "p95_s": 5.532517062000807,
+    "p99_s": 8.792690898999808
+  },
+  "tokens": {
+    "input_per_question": 6930.363041289023,
+    "output_per_question": 332.2034239677744
+  },
+  "memory_tokens": {
+    "ingest": {
+      "embedding_calls": 5882,
+      "embedding_tokens": 241508,
+      "llm_calls": 5882,
+      "llm_input_tokens": 6541845,
+      "llm_output_tokens": 826209
+    },
+    "search_total": 40016
+  },
+  "errors": 0,
+  "memory_tokens_total": 7649578.0,
+  "by_category": {
+    "adversarial": {
+      "judge_accuracy": 1.0,
+      "attribution": {
+        "correct": 1.0,
+        "agent_fault": 0.0,
+        "memory_fault": 0.0,
+        "correct_despite_miss": 0.0,
+        "found": 1.0,
+        "missed": 0.0,
+        "correct_when_found": 1.0,
+        "correct_when_missed": 0.0,
+        "lift": 1.0,
+        "n": 2
+      },
+      "memory_lift": 1.0
+    },
+    "multi-hop": {
+      "judge_accuracy": 0.37943262411347517,
+      "attribution": {
+        "correct": 0.24468085106382978,
+        "agent_fault": 0.1950354609929078,
+        "memory_fault": 0.425531914893617,
+        "correct_despite_miss": 0.1347517730496454,
+        "found": 0.4397163120567376,
+        "missed": 0.5602836879432624,
+        "correct_when_found": 0.5564516129032258,
+        "correct_when_missed": 0.24050632911392406,
+        "lift": 0.13892629499955111,
+        "n": 282
+      },
+      "memory_lift": 0.13892629499955111
+    },
+    "open-domain": {
+      "judge_accuracy": 0.3229166666666667,
+      "attribution": {
+        "correct": 0.20652173913043478,
+        "agent_fault": 0.358695652173913,
+        "memory_fault": 0.33695652173913043,
+        "correct_despite_miss": 0.09782608695652174,
+        "found": 0.5652173913043478,
+        "missed": 0.43478260869565216,
+        "correct_when_found": 0.36538461538461536,
+        "correct_when_missed": 0.225,
+        "lift": 0.0793478260869565,
+        "n": 92
+      },
+      "memory_lift": 0.0793478260869565
+    },
+    "single-hop": {
+      "judge_accuracy": 0.8145065398335315,
+      "attribution": {
+        "correct": 0.8097502972651606,
+        "agent_fault": 0.16884661117717004,
+        "memory_fault": 0.016646848989298454,
+        "correct_despite_miss": 0.0047562425683709865,
+        "found": 0.9785969084423306,
+        "missed": 0.02140309155766944,
+        "correct_when_found": 0.827460510328068,
+        "correct_when_missed": 0.2222222222222222,
+        "lift": 0.5922843176113093,
+        "n": 841
+      },
+      "memory_lift": 0.5922843176113093
+    },
+    "temporal": {
+      "judge_accuracy": 0.7258566978193146,
+      "attribution": {
+        "correct": 0.7102803738317757,
+        "agent_fault": 0.23052959501557632,
+        "memory_fault": 0.04361370716510903,
+        "correct_despite_miss": 0.01557632398753894,
+        "found": 0.940809968847352,
+        "missed": 0.059190031152647975,
+        "correct_when_found": 0.7549668874172185,
+        "correct_when_missed": 0.2631578947368421,
+        "lift": 0.4626988030824725,
+        "n": 321
+      },
+      "memory_lift": 0.4626988030824725
+    }
+  }
+}
