@@ -50,10 +50,10 @@ Latest run per system x dataset x models. Each row's full per-question output li
 | locomo |  | memos | 2.0.33 | 1 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 1986 | 2.714 | 0.487 | 0.341 | 3261686.000 | 0.5208 | 1.5317 |
 | locomo |  | memos | 2.0.33 | 5 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 1986 | 10.237 | 0.626 | 0.423 | 3128838.000 | 0.6132 | 1.5212 |
 | locomo |  | memos | 2.0.33 | 3 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 1986 | 6.704 | 0.602 | 0.411 | 3211284.000 | 0.5147 | 1.3892 |
-| longmemeval | xs-shared | cognee | 1.5.4 | 1 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 3.696 | 0.432 | 0.240 | 10238679.000 | 11.6792 | 290.1199 |
-| longmemeval | xs-shared | cognee | 1.5.4 | 3 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 8.769 | 0.587 | 0.459 | 9761465.000 | 11.6863 | 145.2691 |
-| longmemeval | xs-shared | cognee | 1.5.4 | 10 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 27.777 | 0.642 | 0.575 | 9687216.000 | 6.8486 | 70.6152 |
 | longmemeval | xs-shared | cognee | 1.5.4 | 5 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 14.329 | 0.577 | 0.497 | 9774340.000 | 6.4545 | 70.2917 |
+| longmemeval | xs-shared | cognee | 1.5.4 | 1 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 3.376 | 0.490 | 0.210 | 10420945.000 | 12.1417 | 72.2790 |
+| longmemeval | xs-shared | cognee | 1.5.4 | 10 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 20.729 | 0.785 | 0.491 | 9671132.000 | 4.3854 | 61.9784 |
+| longmemeval | xs-shared | cognee | 1.5.4 | 3 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 7.040 | 0.687 | 0.454 | 9774078.000 | 6.3870 | 43.1197 |
 | longmemeval | xs-shared | everos | 1.4.2 | 10 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 9.417 | 0.722 | 0.597 | 28300431.000 | 0.6250 | 1.7500 |
 | longmemeval | xs-shared | everos | 1.4.2 | 3 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 3.921 | 0.722 | 0.400 | 26543278.000 | 0.5066 | 1.6844 |
 | longmemeval | xs-shared | everos | 1.4.2 | 1 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 2.821 | 0.583 | 0.297 | 32698935.000 | 0.7023 | 2.0140 |
@@ -439,7 +439,7 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | everos | 1.4.2 | 0.795 | 0.205 | 0.583 |
 | mem0 | 2.0.20 | 0.616 | 0.384 | 0.570 |
 | langmem | 0.0.30 | 0.538 | 0.462 | 0.517 |
-| cognee | 1.5.4 | 0.738 | 0.262 | 0.439 |
+| cognee | 1.5.4 | 0.839 | 0.161 | 0.376 |
 
 **Missed.** The memory failed. `correct without evidence` is the agent right anyway, from prior knowledge or a guess; `wrong without evidence` is what this memory's misses actually cost.
 
@@ -451,7 +451,7 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | everos | 1.4.2 | 0.286 | 0.714 | 0.417 |
 | mem0 | 2.0.20 | 0.169 | 0.831 | 0.430 |
 | langmem | 0.0.30 | 0.205 | 0.795 | 0.483 |
-| cognee | 1.5.4 | 0.193 | 0.807 | 0.561 |
+| cognee | 1.5.4 | 0.280 | 0.720 | 0.624 |
 
 #### longmemeval (xs-shared): memory lift (k=1)
 
@@ -463,7 +463,7 @@ What the memory contributed, as one number. `lift` is the accuracy the memory ad
 | hindsight | 1.0.0 | 0.662 | 0.750 | 0.275 | 0.475 | 0.315 |
 | everos | 1.4.2 | 0.583 | 0.795 | 0.286 | 0.510 | 0.297 |
 | mem0 | 2.0.20 | 0.570 | 0.616 | 0.169 | 0.447 | 0.255 |
-| cognee | 1.5.4 | 0.439 | 0.738 | 0.193 | 0.546 | 0.240 |
+| cognee | 1.5.4 | 0.376 | 0.839 | 0.280 | 0.560 | 0.210 |
 | fraise | 0.3.7 | 0.616 | 0.484 | 0.155 | 0.329 | 0.202 |
 | langmem | 0.0.30 | 0.517 | 0.538 | 0.205 | 0.333 | 0.172 |
 
@@ -505,7 +505,7 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | memos | 2.0.33 | 0.815 | 0.185 | 0.821 |
 | everos | 1.4.2 | 0.813 | 0.187 | 0.815 |
 | fraise | 0.3.7 | 0.640 | 0.360 | 0.755 |
-| cognee | 1.5.4 | 0.760 | 0.240 | 0.727 |
+| cognee | 1.5.4 | 0.869 | 0.131 | 0.713 |
 
 **Missed.** The memory failed. `correct without evidence` is the agent right anyway, from prior knowledge or a guess; `wrong without evidence` is what this memory's misses actually cost.
 
@@ -517,7 +517,7 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | memos | 2.0.33 | 0.407 | 0.593 | 0.179 |
 | everos | 1.4.2 | 0.321 | 0.679 | 0.185 |
 | fraise | 0.3.7 | 0.243 | 0.757 | 0.245 |
-| cognee | 1.5.4 | 0.128 | 0.872 | 0.273 |
+| cognee | 1.5.4 | 0.233 | 0.767 | 0.287 |
 
 #### longmemeval (xs-shared): memory lift (k=3)
 
@@ -526,7 +526,7 @@ What the memory contributed, as one number. `lift` is the accuracy the memory ad
 | system | version | found | correct with evidence | correct without evidence | gain | lift |
 | --- | --- | --- | --- | --- | --- | --- |
 | langmem | 0.0.30 | 0.854 | 0.597 | 0.045 | 0.551 | 0.471 |
-| cognee | 1.5.4 | 0.727 | 0.760 | 0.128 | 0.631 | 0.459 |
+| cognee | 1.5.4 | 0.713 | 0.869 | 0.233 | 0.637 | 0.454 |
 | mem0 | 2.0.20 | 0.828 | 0.640 | 0.115 | 0.525 | 0.434 |
 | everos | 1.4.2 | 0.815 | 0.813 | 0.321 | 0.492 | 0.400 |
 | hindsight | 1.0.0 | 0.841 | 0.780 | 0.333 | 0.446 | 0.375 |
@@ -637,7 +637,7 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | hindsight | 1.0.0 | 0.752 | 0.248 | 0.934 |
 | memos | 2.0.33 | 0.793 | 0.207 | 0.927 |
 | fraise | 0.3.7 | 0.655 | 0.345 | 0.921 |
-| cognee | 1.5.4 | 0.707 | 0.293 | 0.899 |
+| cognee | 1.5.4 | 0.850 | 0.150 | 0.882 |
 
 **Missed.** The memory failed. `correct without evidence` is the agent right anyway, from prior knowledge or a guess; `wrong without evidence` is what this memory's misses actually cost.
 
@@ -649,7 +649,7 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | hindsight | 1.0.0 | 0.500 | 0.500 | 0.066 |
 | memos | 2.0.33 | 0.545 | 0.455 | 0.073 |
 | fraise | 0.3.7 | 0.250 | 0.750 | 0.079 |
-| cognee | 1.5.4 | 0.067 | 0.933 | 0.101 |
+| cognee | 1.5.4 | 0.294 | 0.706 | 0.118 |
 
 #### longmemeval (xs-shared): memory lift (k=10)
 
@@ -658,7 +658,7 @@ What the memory contributed, as one number. `lift` is the accuracy the memory ad
 | system | version | found | correct with evidence | correct without evidence | gain | lift |
 | --- | --- | --- | --- | --- | --- | --- |
 | everos | 1.4.2 | 0.947 | 0.755 | 0.125 | 0.630 | 0.597 |
-| cognee | 1.5.4 | 0.899 | 0.707 | 0.067 | 0.640 | 0.575 |
+| cognee | 1.5.4 | 0.882 | 0.850 | 0.294 | 0.556 | 0.491 |
 | mem0 | 2.0.20 | 0.954 | 0.611 | 0.143 | 0.468 | 0.447 |
 | fraise | 0.3.7 | 0.921 | 0.655 | 0.250 | 0.405 | 0.373 |
 | langmem | 0.0.30 | 0.980 | 0.601 | 0.333 | 0.268 | 0.263 |

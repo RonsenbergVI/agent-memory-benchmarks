@@ -1,0 +1,236 @@
+[
+  {
+    "sample_id": "user_0",
+    "ingest_s": 1908.0526804669998,
+    "num_turns": 1315,
+    "num_sessions": 117,
+    "system_stats": {
+      "documents": 117,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 879.4952390370004,
+    "token_usage": {
+      "llm_input_tokens": 1367655,
+      "llm_output_tokens": 547647,
+      "llm_calls": 238,
+      "embedding_tokens": 616850,
+      "embedding_calls": 1010
+    }
+  },
+  {
+    "sample_id": "user_1",
+    "ingest_s": 1562.204866949,
+    "num_turns": 1205,
+    "num_sessions": 109,
+    "system_stats": {
+      "documents": 109,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 772.4846061989999,
+    "token_usage": {
+      "llm_input_tokens": 1271985,
+      "llm_output_tokens": 472014,
+      "llm_calls": 222,
+      "embedding_tokens": 552159,
+      "embedding_calls": 900
+    }
+  },
+  {
+    "sample_id": "user_2",
+    "ingest_s": 1498.036949303,
+    "num_turns": 1226,
+    "num_sessions": 109,
+    "system_stats": {
+      "documents": 109,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 729.2814127829997,
+    "token_usage": {
+      "llm_input_tokens": 1247444,
+      "llm_output_tokens": 458955,
+      "llm_calls": 220,
+      "embedding_tokens": 548187,
+      "embedding_calls": 902
+    }
+  },
+  {
+    "sample_id": "19b5f2b3_abs",
+    "ingest_s": 125.29790222400015,
+    "num_turns": 62,
+    "num_sessions": 6,
+    "system_stats": {
+      "documents": 6,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 17.227349323,
+    "token_usage": {
+      "llm_input_tokens": 59108,
+      "llm_output_tokens": 31675,
+      "llm_calls": 12,
+      "embedding_tokens": 27410,
+      "embedding_calls": 48
+    }
+  },
+  {
+    "sample_id": "29f2956b_abs",
+    "ingest_s": 107.8935427880001,
+    "num_turns": 66,
+    "num_sessions": 6,
+    "system_stats": {
+      "documents": 6,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 6.31282702200042,
+    "token_usage": {
+      "llm_input_tokens": 59656,
+      "llm_output_tokens": 33120,
+      "llm_calls": 12,
+      "embedding_tokens": 34061,
+      "embedding_calls": 62
+    }
+  },
+  {
+    "sample_id": "eeda8a6d_abs",
+    "ingest_s": 144.1268175549999,
+    "num_turns": 80,
+    "num_sessions": 7,
+    "system_stats": {
+      "documents": 7,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 7.0693528090000655,
+    "token_usage": {
+      "llm_input_tokens": 77907,
+      "llm_output_tokens": 39762,
+      "llm_calls": 14,
+      "embedding_tokens": 38354,
+      "embedding_calls": 64
+    }
+  },
+  {
+    "sample_id": "edced276_abs",
+    "ingest_s": 163.978786527,
+    "num_turns": 100,
+    "num_sessions": 7,
+    "system_stats": {
+      "documents": 7,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 7.755150769000011,
+    "token_usage": {
+      "llm_input_tokens": 72951,
+      "llm_output_tokens": 37263,
+      "llm_calls": 14,
+      "embedding_tokens": 34656,
+      "embedding_calls": 63
+    }
+  },
+  {
+    "sample_id": "ba358f49_abs",
+    "ingest_s": 109.33421785400014,
+    "num_turns": 76,
+    "num_sessions": 7,
+    "system_stats": {
+      "documents": 7,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 22.204655468000055,
+    "token_usage": {
+      "llm_input_tokens": 68801,
+      "llm_output_tokens": 31767,
+      "llm_calls": 14,
+      "embedding_tokens": 32124,
+      "embedding_calls": 56
+    }
+  },
+  {
+    "sample_id": "09ba9854_abs",
+    "ingest_s": 109.25471782199975,
+    "num_turns": 66,
+    "num_sessions": 7,
+    "system_stats": {
+      "documents": 7,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 7.65742916399995,
+    "token_usage": {
+      "llm_input_tokens": 59945,
+      "llm_output_tokens": 26212,
+      "llm_calls": 14,
+      "embedding_tokens": 29026,
+      "embedding_calls": 54
+    }
+  },
+  {
+    "sample_id": "gpt4_93159ced_abs",
+    "ingest_s": 78.18432173200017,
+    "num_turns": 74,
+    "num_sessions": 7,
+    "system_stats": {
+      "documents": 7,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 8.776264827999967,
+    "token_usage": {
+      "llm_input_tokens": 72529,
+      "llm_output_tokens": 22163,
+      "llm_calls": 14,
+      "embedding_tokens": 30769,
+      "embedding_calls": 52
+    }
+  },
+  {
+    "sample_id": "gpt4_fe651585_abs",
+    "ingest_s": 107.7398733770001,
+    "num_turns": 83,
+    "num_sessions": 7,
+    "system_stats": {
+      "documents": 7,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 8.70702824700038,
+    "token_usage": {
+      "llm_input_tokens": 75503,
+      "llm_output_tokens": 34346,
+      "llm_calls": 14,
+      "embedding_tokens": 37648,
+      "embedding_calls": 63
+    }
+  },
+  {
+    "sample_id": "2698e78f_abs",
+    "ingest_s": 95.12168489299984,
+    "num_turns": 74,
+    "num_sessions": 7,
+    "system_stats": {
+      "documents": 7,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 4.063285077000273,
+    "token_usage": {
+      "llm_input_tokens": 58495,
+      "llm_output_tokens": 28493,
+      "llm_calls": 14,
+      "embedding_tokens": 29725,
+      "embedding_calls": 59
+    }
+  },
+  {
+    "sample_id": "0ddfec37_abs",
+    "ingest_s": 103.95078590399999,
+    "num_turns": 62,
+    "num_sessions": 7,
+    "system_stats": {
+      "documents": 7,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 7.871004140999958,
+    "token_usage": {
+      "llm_input_tokens": 76627,
+      "llm_output_tokens": 33124,
+      "llm_calls": 14,
+      "embedding_tokens": 36349,
+      "embedding_calls": 61
+    }
+  }
+]
