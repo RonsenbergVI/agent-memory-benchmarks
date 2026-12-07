@@ -10,10 +10,10 @@ Latest run per system x dataset x models. Each row's full per-question output li
 
 | dataset | variant | system | system_version | k | ingestion_model | embedding_model | system_params | model | judge_model | max_turns | sample_seed | workers | num_questions | hits_per_query | judge_accuracy | memory_lift | memory_tokens_total | search_p50_s | search_p95_s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| locomo |  | cognee | 1.5.4 | 5 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 1986 | 10.712 | 0.457 | 0.331 | 19422806.000 | 5.6849 | 26.4175 |
-| locomo |  | cognee | 1.5.4 | 1 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 1986 | 2.767 | 0.300 | 0.207 | 24444088.000 | 7.6100 | 29.7052 |
 | locomo |  | cognee | 1.5.4 | 3 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 1986 | 6.582 | 0.530 | 0.403 | 19992010.000 | 5.5483 | 33.2271 |
 | locomo |  | cognee | 1.5.4 | 10 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 1986 | 16.677 | 0.697 | 0.522 | 15760743.000 | 4.4256 | 24.3183 |
+| locomo |  | cognee | 1.5.4 | 1 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 1986 | 2.778 | 0.368 | 0.275 | 24735785.000 | 5.1413 | 14.8602 |
+| locomo |  | cognee | 1.5.4 | 5 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 1986 | 9.534 | 0.602 | 0.453 | 17726757.000 | 3.1652 | 10.8172 |
 | locomo |  | everos | 1.4.2 | 1 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 1986 | 1.884 | 0.602 | 0.409 | 9540680.000 | 0.3210 | 1.1761 |
 | locomo |  | everos | 1.4.2 | 10 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 1986 | 8.086 | 0.728 | 0.432 | 9506416.000 | 0.3295 | 1.0849 |
 | locomo |  | everos | 1.4.2 | 3 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 1986 | 2.904 | 0.680 | 0.443 | 9451621.000 | 0.2770 | 1.0214 |
@@ -134,7 +134,7 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | memos | 2.0.33 | 0.714 | 0.286 | 0.599 |
 | langmem | 0.0.30 | 0.571 | 0.429 | 0.521 |
 | graphiti | 0.31.1 | 0.462 | 0.538 | 0.492 |
-| cognee | 1.5.4 | 0.689 | 0.311 | 0.347 |
+| cognee | 1.5.4 | 0.857 | 0.143 | 0.360 |
 
 **Missed.** The memory failed. `correct without evidence` is the agent right anyway, from prior knowledge or a guess; `wrong without evidence` is what this memory's misses actually cost.
 
@@ -147,7 +147,7 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | memos | 2.0.33 | 0.146 | 0.854 | 0.401 |
 | langmem | 0.0.30 | 0.102 | 0.898 | 0.479 |
 | graphiti | 0.31.1 | 0.081 | 0.919 | 0.508 |
-| cognee | 1.5.4 | 0.094 | 0.906 | 0.653 |
+| cognee | 1.5.4 | 0.093 | 0.907 | 0.640 |
 
 #### locomo: memory lift (k=1)
 
@@ -159,9 +159,9 @@ What the memory contributed, as one number. `lift` is the accuracy the memory ad
 | hindsight | 1.0.0 | 0.706 | 0.704 | 0.131 | 0.574 | 0.405 |
 | memos | 2.0.33 | 0.599 | 0.714 | 0.146 | 0.569 | 0.341 |
 | fraise | 0.4.4 | 0.728 | 0.638 | 0.177 | 0.461 | 0.336 |
+| cognee | 1.5.4 | 0.360 | 0.857 | 0.093 | 0.764 | 0.275 |
 | langmem | 0.0.30 | 0.521 | 0.571 | 0.102 | 0.469 | 0.245 |
 | mem0 | 2.0.20 | 0.603 | 0.495 | 0.130 | 0.365 | 0.220 |
-| cognee | 1.5.4 | 0.347 | 0.689 | 0.094 | 0.595 | 0.207 |
 | graphiti | 0.31.1 | 0.492 | 0.462 | 0.081 | 0.381 | 0.187 |
 
 #### locomo: system comparison (k=1)
@@ -272,7 +272,7 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | langmem | 0.0.30 | 0.522 | 0.478 | 0.765 |
 | memos | 2.0.33 | 0.772 | 0.228 | 0.745 |
 | graphiti | 0.31.1 | 0.455 | 0.545 | 0.648 |
-| cognee | 1.5.4 | 0.651 | 0.349 | 0.631 |
+| cognee | 1.5.4 | 0.858 | 0.142 | 0.638 |
 
 **Missed.** The memory failed. `correct without evidence` is the agent right anyway, from prior knowledge or a guess; `wrong without evidence` is what this memory's misses actually cost.
 
@@ -285,7 +285,7 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | langmem | 0.0.30 | 0.207 | 0.793 | 0.235 |
 | memos | 2.0.33 | 0.204 | 0.796 | 0.255 |
 | graphiti | 0.31.1 | 0.109 | 0.891 | 0.352 |
-| cognee | 1.5.4 | 0.125 | 0.875 | 0.369 |
+| cognee | 1.5.4 | 0.149 | 0.851 | 0.362 |
 
 #### locomo: memory lift (k=5)
 
@@ -294,10 +294,10 @@ What the memory contributed, as one number. `lift` is the accuracy the memory ad
 | system | version | found | correct with evidence | correct without evidence | gain | lift |
 | --- | --- | --- | --- | --- | --- | --- |
 | hindsight | 1.0.0 | 0.858 | 0.736 | 0.197 | 0.538 | 0.462 |
+| cognee | 1.5.4 | 0.638 | 0.858 | 0.149 | 0.709 | 0.453 |
 | fraise | 0.4.4 | 0.847 | 0.767 | 0.238 | 0.528 | 0.448 |
 | everos | 1.4.2 | 0.824 | 0.797 | 0.277 | 0.520 | 0.429 |
 | memos | 2.0.33 | 0.745 | 0.772 | 0.204 | 0.568 | 0.423 |
-| cognee | 1.5.4 | 0.631 | 0.651 | 0.125 | 0.526 | 0.331 |
 | mem0 | 2.0.20 | 0.824 | 0.513 | 0.199 | 0.314 | 0.258 |
 | langmem | 0.0.30 | 0.765 | 0.522 | 0.207 | 0.315 | 0.241 |
 | graphiti | 0.31.1 | 0.648 | 0.455 | 0.109 | 0.346 | 0.224 |
