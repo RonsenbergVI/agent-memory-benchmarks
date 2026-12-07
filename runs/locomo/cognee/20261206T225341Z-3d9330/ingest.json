@@ -1,0 +1,182 @@
+[
+  {
+    "sample_id": "conv-26",
+    "ingest_s": 202.305657784,
+    "num_turns": 419,
+    "num_sessions": 19,
+    "system_stats": {
+      "documents": 19,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 1974.003876974,
+    "token_usage": {
+      "llm_input_tokens": 98843,
+      "llm_output_tokens": 45996,
+      "llm_calls": 38,
+      "embedding_tokens": 47848,
+      "embedding_calls": 141
+    }
+  },
+  {
+    "sample_id": "conv-30",
+    "ingest_s": 159.03524417800003,
+    "num_turns": 369,
+    "num_sessions": 19,
+    "system_stats": {
+      "documents": 19,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 950.1245132759999,
+    "token_usage": {
+      "llm_input_tokens": 86247,
+      "llm_output_tokens": 33526,
+      "llm_calls": 38,
+      "embedding_tokens": 38594,
+      "embedding_calls": 135
+    }
+  },
+  {
+    "sample_id": "conv-41",
+    "ingest_s": 294.67234204600004,
+    "num_turns": 663,
+    "num_sessions": 32,
+    "system_stats": {
+      "documents": 32,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 2517.5861054380002,
+    "token_usage": {
+      "llm_input_tokens": 152272,
+      "llm_output_tokens": 63661,
+      "llm_calls": 64,
+      "embedding_tokens": 72817,
+      "embedding_calls": 227
+    }
+  },
+  {
+    "sample_id": "conv-42",
+    "ingest_s": 241.41576720099988,
+    "num_turns": 629,
+    "num_sessions": 29,
+    "system_stats": {
+      "documents": 29,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 3537.9488682379997,
+    "token_usage": {
+      "llm_input_tokens": 136963,
+      "llm_output_tokens": 59703,
+      "llm_calls": 58,
+      "embedding_tokens": 63995,
+      "embedding_calls": 207
+    }
+  },
+  {
+    "sample_id": "conv-43",
+    "ingest_s": 1237.832003897,
+    "num_turns": 680,
+    "num_sessions": 29,
+    "system_stats": {
+      "documents": 29,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 2318.4223654869998,
+    "token_usage": {
+      "llm_input_tokens": 146337,
+      "llm_output_tokens": 56089,
+      "llm_calls": 58,
+      "embedding_tokens": 68554,
+      "embedding_calls": 208
+    }
+  },
+  {
+    "sample_id": "conv-44",
+    "ingest_s": 462.25002696599995,
+    "num_turns": 675,
+    "num_sessions": 28,
+    "system_stats": {
+      "documents": 28,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 1686.1178762680001,
+    "token_usage": {
+      "llm_input_tokens": 144110,
+      "llm_output_tokens": 61390,
+      "llm_calls": 56,
+      "embedding_tokens": 67970,
+      "embedding_calls": 201
+    }
+  },
+  {
+    "sample_id": "conv-47",
+    "ingest_s": 246.48249829799988,
+    "num_turns": 689,
+    "num_sessions": 31,
+    "system_stats": {
+      "documents": 31,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 1185.1419121079998,
+    "token_usage": {
+      "llm_input_tokens": 142989,
+      "llm_output_tokens": 61336,
+      "llm_calls": 62,
+      "embedding_tokens": 69887,
+      "embedding_calls": 223
+    }
+  },
+  {
+    "sample_id": "conv-48",
+    "ingest_s": 275.2214135479999,
+    "num_turns": 681,
+    "num_sessions": 30,
+    "system_stats": {
+      "documents": 30,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 1452.6278271349993,
+    "token_usage": {
+      "llm_input_tokens": 141618,
+      "llm_output_tokens": 76315,
+      "llm_calls": 60,
+      "embedding_tokens": 74856,
+      "embedding_calls": 220
+    }
+  },
+  {
+    "sample_id": "conv-49",
+    "ingest_s": 202.15961615299966,
+    "num_turns": 509,
+    "num_sessions": 25,
+    "system_stats": {
+      "documents": 25,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 952.9436640999993,
+    "token_usage": {
+      "llm_input_tokens": 117571,
+      "llm_output_tokens": 56797,
+      "llm_calls": 50,
+      "embedding_tokens": 58832,
+      "embedding_calls": 184
+    }
+  },
+  {
+    "sample_id": "conv-50",
+    "ingest_s": 219.6954301909991,
+    "num_turns": 568,
+    "num_sessions": 30,
+    "system_stats": {
+      "documents": 30,
+      "search_type": "CHUNKS"
+    },
+    "conversation_s": 981.6757363950001,
+    "token_usage": {
+      "llm_input_tokens": 144690,
+      "llm_output_tokens": 60868,
+      "llm_calls": 60,
+      "embedding_tokens": 65341,
+      "embedding_calls": 212
+    }
+  }
+]
