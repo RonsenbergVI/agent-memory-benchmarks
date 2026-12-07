@@ -50,10 +50,10 @@ Latest run per system x dataset x models. Each row's full per-question output li
 | locomo |  | memos | 2.0.33 | 1 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 1986 | 2.714 | 0.487 | 0.341 | 3261686.000 | 0.5208 | 1.5317 |
 | locomo |  | memos | 2.0.33 | 5 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 1986 | 10.237 | 0.626 | 0.423 | 3128838.000 | 0.6132 | 1.5212 |
 | locomo |  | memos | 2.0.33 | 3 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 1986 | 6.704 | 0.602 | 0.411 | 3211284.000 | 0.5147 | 1.3892 |
-| longmemeval | xs-shared | cognee | 1.5.4 | 5 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 14.329 | 0.577 | 0.497 | 9774340.000 | 6.4545 | 70.2917 |
 | longmemeval | xs-shared | cognee | 1.5.4 | 1 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 3.376 | 0.490 | 0.210 | 10420945.000 | 12.1417 | 72.2790 |
 | longmemeval | xs-shared | cognee | 1.5.4 | 10 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 20.729 | 0.785 | 0.491 | 9671132.000 | 4.3854 | 61.9784 |
 | longmemeval | xs-shared | cognee | 1.5.4 | 3 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 7.040 | 0.687 | 0.454 | 9774078.000 | 6.3870 | 43.1197 |
+| longmemeval | xs-shared | cognee | 1.5.4 | 5 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 10.629 | 0.768 | 0.510 | 9638564.000 | 4.3480 | 10.3312 |
 | longmemeval | xs-shared | everos | 1.4.2 | 10 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 9.417 | 0.722 | 0.597 | 28300431.000 | 0.6250 | 1.7500 |
 | longmemeval | xs-shared | everos | 1.4.2 | 3 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 3.921 | 0.722 | 0.400 | 26543278.000 | 0.5066 | 1.6844 |
 | longmemeval | xs-shared | everos | 1.4.2 | 1 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 2.821 | 0.583 | 0.297 | 32698935.000 | 0.7023 | 2.0140 |
@@ -570,8 +570,8 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | hindsight | 1.0.0 | 0.766 | 0.234 | 0.907 |
 | everos | 1.4.2 | 0.794 | 0.206 | 0.868 |
 | memos | 2.0.33 | 0.794 | 0.206 | 0.868 |
-| cognee | 1.5.4 | 0.677 | 0.323 | 0.832 |
 | fraise | 0.3.7 | 0.661 | 0.339 | 0.821 |
+| cognee | 1.5.4 | 0.900 | 0.100 | 0.795 |
 
 **Missed.** The memory failed. `correct without evidence` is the agent right anyway, from prior knowledge or a guess; `wrong without evidence` is what this memory's misses actually cost.
 
@@ -582,8 +582,8 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | hindsight | 1.0.0 | 0.429 | 0.571 | 0.093 |
 | everos | 1.4.2 | 0.300 | 0.700 | 0.132 |
 | memos | 2.0.33 | 0.500 | 0.500 | 0.132 |
-| cognee | 1.5.4 | 0.080 | 0.920 | 0.168 |
 | fraise | 0.3.7 | 0.259 | 0.741 | 0.179 |
+| cognee | 1.5.4 | 0.258 | 0.742 | 0.205 |
 
 #### longmemeval (xs-shared): memory lift (k=5)
 
@@ -592,7 +592,7 @@ What the memory contributed, as one number. `lift` is the accuracy the memory ad
 | system | version | found | correct with evidence | correct without evidence | gain | lift |
 | --- | --- | --- | --- | --- | --- | --- |
 | mem0 | 2.0.20 | 0.927 | 0.593 | 0.000 | 0.593 | 0.550 |
-| cognee | 1.5.4 | 0.832 | 0.677 | 0.080 | 0.597 | 0.497 |
+| cognee | 1.5.4 | 0.795 | 0.900 | 0.258 | 0.642 | 0.510 |
 | everos | 1.4.2 | 0.868 | 0.794 | 0.300 | 0.494 | 0.428 |
 | langmem | 0.0.30 | 0.927 | 0.586 | 0.182 | 0.404 | 0.374 |
 | fraise | 0.3.7 | 0.821 | 0.661 | 0.259 | 0.402 | 0.330 |
