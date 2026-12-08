@@ -1,0 +1,152 @@
+[
+  {
+    "sample_id": "conv-26",
+    "ingest_s": 223.92302008899998,
+    "num_turns": 419,
+    "num_sessions": 19,
+    "system_stats": {},
+    "conversation_s": 521.131646533,
+    "token_usage": {
+      "llm_input_tokens": 288263,
+      "llm_output_tokens": 44933,
+      "llm_calls": 19,
+      "embedding_tokens": 27144,
+      "embedding_calls": 57
+    }
+  },
+  {
+    "sample_id": "conv-30",
+    "ingest_s": 189.63408233700002,
+    "num_turns": 369,
+    "num_sessions": 19,
+    "system_stats": {},
+    "conversation_s": 282.21809904199995,
+    "token_usage": {
+      "llm_input_tokens": 280388,
+      "llm_output_tokens": 38030,
+      "llm_calls": 19,
+      "embedding_tokens": 21235,
+      "embedding_calls": 57
+    }
+  },
+  {
+    "sample_id": "conv-41",
+    "ingest_s": 338.698400338,
+    "num_turns": 663,
+    "num_sessions": 32,
+    "system_stats": {},
+    "conversation_s": 502.312015041,
+    "token_usage": {
+      "llm_input_tokens": 475132,
+      "llm_output_tokens": 66299,
+      "llm_calls": 32,
+      "embedding_tokens": 39337,
+      "embedding_calls": 96
+    }
+  },
+  {
+    "sample_id": "conv-42",
+    "ingest_s": 300.093189093,
+    "num_turns": 629,
+    "num_sessions": 29,
+    "system_stats": {},
+    "conversation_s": 760.5898501080001,
+    "token_usage": {
+      "llm_input_tokens": 431679,
+      "llm_output_tokens": 60332,
+      "llm_calls": 29,
+      "embedding_tokens": 35059,
+      "embedding_calls": 87
+    }
+  },
+  {
+    "sample_id": "conv-43",
+    "ingest_s": 328.63111722899987,
+    "num_turns": 680,
+    "num_sessions": 29,
+    "system_stats": {},
+    "conversation_s": 684.2338680180001,
+    "token_usage": {
+      "llm_input_tokens": 435693,
+      "llm_output_tokens": 65036,
+      "llm_calls": 29,
+      "embedding_tokens": 40497,
+      "embedding_calls": 87
+    }
+  },
+  {
+    "sample_id": "conv-44",
+    "ingest_s": 313.43122078400006,
+    "num_turns": 675,
+    "num_sessions": 28,
+    "system_stats": {},
+    "conversation_s": 447.37927626600003,
+    "token_usage": {
+      "llm_input_tokens": 423615,
+      "llm_output_tokens": 63805,
+      "llm_calls": 28,
+      "embedding_tokens": 38531,
+      "embedding_calls": 84
+    }
+  },
+  {
+    "sample_id": "conv-47",
+    "ingest_s": 342.242295002,
+    "num_turns": 689,
+    "num_sessions": 31,
+    "system_stats": {},
+    "conversation_s": 500.04670660400006,
+    "token_usage": {
+      "llm_input_tokens": 457247,
+      "llm_output_tokens": 67355,
+      "llm_calls": 31,
+      "embedding_tokens": 38469,
+      "embedding_calls": 93
+    }
+  },
+  {
+    "sample_id": "conv-48",
+    "ingest_s": 332.58369105600013,
+    "num_turns": 681,
+    "num_sessions": 30,
+    "system_stats": {},
+    "conversation_s": 648.673147338,
+    "token_usage": {
+      "llm_input_tokens": 445690,
+      "llm_output_tokens": 68224,
+      "llm_calls": 30,
+      "embedding_tokens": 38725,
+      "embedding_calls": 90
+    }
+  },
+  {
+    "sample_id": "conv-49",
+    "ingest_s": 289.47167151099984,
+    "num_turns": 509,
+    "num_sessions": 25,
+    "system_stats": {},
+    "conversation_s": 570.487618958,
+    "token_usage": {
+      "llm_input_tokens": 371403,
+      "llm_output_tokens": 59873,
+      "llm_calls": 25,
+      "embedding_tokens": 30721,
+      "embedding_calls": 75
+    }
+  },
+  {
+    "sample_id": "conv-50",
+    "ingest_s": 307.0167265549999,
+    "num_turns": 568,
+    "num_sessions": 30,
+    "system_stats": {},
+    "conversation_s": 564.711391111,
+    "token_usage": {
+      "llm_input_tokens": 449624,
+      "llm_output_tokens": 61379,
+      "llm_calls": 30,
+      "embedding_tokens": 35696,
+      "embedding_calls": 90
+    }
+  }
+]

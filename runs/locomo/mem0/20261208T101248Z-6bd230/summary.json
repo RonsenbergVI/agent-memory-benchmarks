@@ -1,0 +1,146 @@
+{
+  "run_id": "20261208T101248Z-6bd230",
+  "system": "mem0",
+  "system_version": "2.0.20",
+  "dataset": "locomo",
+  "variant": null,
+  "k": 5,
+  "model": "anthropic:claude-haiku-5-5",
+  "judge_model": "anthropic:claude-haiku-5-5",
+  "num_samples": 10,
+  "num_questions": 1986,
+  "ingestion_model": "anthropic:claude-haiku-5-5",
+  "embedding_model": "openai:text-embedding-3-small",
+  "workers": 3,
+  "ingest": {
+    "total_s": 2965.7254139939996,
+    "total_turns": 5882,
+    "total_sessions": 272
+  },
+  "conversation": {
+    "total_s": 5481.783619019
+  },
+  "hits_per_query": 9.358006042296072,
+  "judge_accuracy": 0.6621271076523995,
+  "attribution": {
+    "correct": 0.6228868660598179,
+    "agent_fault": 0.21586475942782835,
+    "memory_fault": 0.12028608582574772,
+    "correct_despite_miss": 0.04096228868660598,
+    "found": 0.8387516254876463,
+    "missed": 0.16124837451235371,
+    "correct_when_found": 0.7426356589147287,
+    "correct_when_missed": 0.2540322580645161,
+    "lift": 0.4098168966819078,
+    "n": 1538
+  },
+  "memory_lift": 0.4098168966819078,
+  "search_latency": {
+    "p50_s": 0.9401382810001451,
+    "p95_s": 2.0669915800003764,
+    "p99_s": 2.7107613780003703
+  },
+  "answer_latency": {
+    "p50_s": 2.373985262999895,
+    "p95_s": 4.8820339120002245,
+    "p99_s": 6.1836952989999645
+  },
+  "tokens": {
+    "input_per_question": 2693.555387713998,
+    "output_per_question": 207.1294058408862
+  },
+  "memory_tokens": {
+    "ingest": {
+      "embedding_calls": 816,
+      "embedding_tokens": 345414,
+      "llm_calls": 272,
+      "llm_input_tokens": 4058734,
+      "llm_output_tokens": 595266
+    },
+    "search_total": 43957
+  },
+  "errors": 0,
+  "memory_tokens_total": 5043371.0,
+  "by_category": {
+    "adversarial": {
+      "judge_accuracy": 1.0,
+      "attribution": {
+        "correct": 1.0,
+        "agent_fault": 0.0,
+        "memory_fault": 0.0,
+        "correct_despite_miss": 0.0,
+        "found": 1.0,
+        "missed": 0.0,
+        "correct_when_found": 1.0,
+        "correct_when_missed": 0.0,
+        "lift": 1.0,
+        "n": 2
+      },
+      "memory_lift": 1.0
+    },
+    "multi-hop": {
+      "judge_accuracy": 0.46099290780141844,
+      "attribution": {
+        "correct": 0.29432624113475175,
+        "agent_fault": 0.16666666666666666,
+        "memory_fault": 0.3723404255319149,
+        "correct_despite_miss": 0.16666666666666666,
+        "found": 0.46099290780141844,
+        "missed": 0.5390070921985816,
+        "correct_when_found": 0.6384615384615384,
+        "correct_when_missed": 0.3092105263157895,
+        "lift": 0.15178238148562895,
+        "n": 282
+      },
+      "memory_lift": 0.15178238148562895
+    },
+    "open-domain": {
+      "judge_accuracy": 0.3333333333333333,
+      "attribution": {
+        "correct": 0.2717391304347826,
+        "agent_fault": 0.3695652173913043,
+        "memory_fault": 0.2826086956521739,
+        "correct_despite_miss": 0.07608695652173914,
+        "found": 0.6413043478260869,
+        "missed": 0.358695652173913,
+        "correct_when_found": 0.423728813559322,
+        "correct_when_missed": 0.21212121212121213,
+        "lift": 0.1357048748353096,
+        "n": 92
+      },
+      "memory_lift": 0.1357048748353096
+    },
+    "single-hop": {
+      "judge_accuracy": 0.7502972651605232,
+      "attribution": {
+        "correct": 0.7419738406658739,
+        "agent_fault": 0.20689655172413793,
+        "memory_fault": 0.04280618311533888,
+        "correct_despite_miss": 0.008323424494649227,
+        "found": 0.9488703923900119,
+        "missed": 0.05112960760998811,
+        "correct_when_found": 0.7819548872180451,
+        "correct_when_missed": 0.16279069767441862,
+        "lift": 0.5875065674861045,
+        "n": 841
+      },
+      "memory_lift": 0.5875065674861045
+    },
+    "temporal": {
+      "judge_accuracy": 0.7040498442367601,
+      "attribution": {
+        "correct": 0.6978193146417445,
+        "agent_fault": 0.2398753894080997,
+        "memory_fault": 0.056074766355140186,
+        "correct_despite_miss": 0.006230529595015576,
+        "found": 0.9376947040498442,
+        "missed": 0.06230529595015576,
+        "correct_when_found": 0.7441860465116279,
+        "correct_when_missed": 0.1,
+        "lift": 0.6040498442367601,
+        "n": 321
+      },
+      "memory_lift": 0.6040498442367601
+    }
+  }
+}
