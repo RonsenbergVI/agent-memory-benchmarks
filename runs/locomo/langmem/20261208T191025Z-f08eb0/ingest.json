@@ -1,0 +1,192 @@
+[
+  {
+    "sample_id": "conv-26",
+    "ingest_s": 152.60517823100002,
+    "num_turns": 419,
+    "num_sessions": 19,
+    "system_stats": {
+      "sessions": 19,
+      "memories": 104,
+      "query_limit": 5
+    },
+    "conversation_s": 472.82699355399996,
+    "token_usage": {
+      "llm_input_tokens": 55290,
+      "llm_output_tokens": 26561,
+      "llm_calls": 19,
+      "embedding_tokens": 10534,
+      "embedding_calls": 142
+    }
+  },
+  {
+    "sample_id": "conv-30",
+    "ingest_s": 131.47330065699998,
+    "num_turns": 369,
+    "num_sessions": 19,
+    "system_stats": {
+      "sessions": 19,
+      "memories": 80,
+      "query_limit": 5
+    },
+    "conversation_s": 248.465005707,
+    "token_usage": {
+      "llm_input_tokens": 48413,
+      "llm_output_tokens": 21776,
+      "llm_calls": 19,
+      "embedding_tokens": 8510,
+      "embedding_calls": 118
+    }
+  },
+  {
+    "sample_id": "conv-41",
+    "ingest_s": 241.88781809500003,
+    "num_turns": 663,
+    "num_sessions": 32,
+    "system_stats": {
+      "sessions": 32,
+      "memories": 155,
+      "query_limit": 5
+    },
+    "conversation_s": 454.36265857099994,
+    "token_usage": {
+      "llm_input_tokens": 85538,
+      "llm_output_tokens": 39681,
+      "llm_calls": 32,
+      "embedding_tokens": 16056,
+      "embedding_calls": 219
+    }
+  },
+  {
+    "sample_id": "conv-42",
+    "ingest_s": 222.30406328999993,
+    "num_turns": 629,
+    "num_sessions": 29,
+    "system_stats": {
+      "sessions": 29,
+      "memories": 149,
+      "query_limit": 5
+    },
+    "conversation_s": 672.2503175709999,
+    "token_usage": {
+      "llm_input_tokens": 77388,
+      "llm_output_tokens": 37819,
+      "llm_calls": 29,
+      "embedding_tokens": 14695,
+      "embedding_calls": 207
+    }
+  },
+  {
+    "sample_id": "conv-43",
+    "ingest_s": 254.62832027299999,
+    "num_turns": 680,
+    "num_sessions": 29,
+    "system_stats": {
+      "sessions": 29,
+      "memories": 151,
+      "query_limit": 5
+    },
+    "conversation_s": 615.949360521,
+    "token_usage": {
+      "llm_input_tokens": 82676,
+      "llm_output_tokens": 41155,
+      "llm_calls": 29,
+      "embedding_tokens": 15885,
+      "embedding_calls": 209
+    }
+  },
+  {
+    "sample_id": "conv-44",
+    "ingest_s": 228.06872255400003,
+    "num_turns": 675,
+    "num_sessions": 28,
+    "system_stats": {
+      "sessions": 28,
+      "memories": 130,
+      "query_limit": 5
+    },
+    "conversation_s": 413.265968898,
+    "token_usage": {
+      "llm_input_tokens": 81412,
+      "llm_output_tokens": 36901,
+      "llm_calls": 28,
+      "embedding_tokens": 13522,
+      "embedding_calls": 186
+    }
+  },
+  {
+    "sample_id": "conv-47",
+    "ingest_s": 258.48528055300017,
+    "num_turns": 689,
+    "num_sessions": 31,
+    "system_stats": {
+      "sessions": 31,
+      "memories": 156,
+      "query_limit": 5
+    },
+    "conversation_s": 440.66781724399993,
+    "token_usage": {
+      "llm_input_tokens": 81198,
+      "llm_output_tokens": 40847,
+      "llm_calls": 31,
+      "embedding_tokens": 15833,
+      "embedding_calls": 218
+    }
+  },
+  {
+    "sample_id": "conv-48",
+    "ingest_s": 254.447912547,
+    "num_turns": 681,
+    "num_sessions": 30,
+    "system_stats": {
+      "sessions": 30,
+      "memories": 144,
+      "query_limit": 5
+    },
+    "conversation_s": 614.2044917370001,
+    "token_usage": {
+      "llm_input_tokens": 80390,
+      "llm_output_tokens": 42392,
+      "llm_calls": 30,
+      "embedding_tokens": 15849,
+      "embedding_calls": 204
+    }
+  },
+  {
+    "sample_id": "conv-49",
+    "ingest_s": 210.6675712419999,
+    "num_turns": 509,
+    "num_sessions": 25,
+    "system_stats": {
+      "sessions": 25,
+      "memories": 115,
+      "query_limit": 5
+    },
+    "conversation_s": 494.46485226200025,
+    "token_usage": {
+      "llm_input_tokens": 66014,
+      "llm_output_tokens": 34551,
+      "llm_calls": 25,
+      "embedding_tokens": 12441,
+      "embedding_calls": 165
+    }
+  },
+  {
+    "sample_id": "conv-50",
+    "ingest_s": 243.29557925500012,
+    "num_turns": 568,
+    "num_sessions": 30,
+    "system_stats": {
+      "sessions": 30,
+      "memories": 135,
+      "query_limit": 5
+    },
+    "conversation_s": 529.5627530649999,
+    "token_usage": {
+      "llm_input_tokens": 80514,
+      "llm_output_tokens": 39335,
+      "llm_calls": 30,
+      "embedding_tokens": 15281,
+      "embedding_calls": 195
+    }
+  }
+]
