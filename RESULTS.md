@@ -74,10 +74,10 @@ Latest run per system x dataset x models. Each row's full per-question output li
 | longmemeval | xs-shared | langmem | 0.0.30 | 3 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 8.464 | 0.517 | 0.471 | 3451981.000 | 0.7589 | 2.1981 |
 | longmemeval | xs-shared | langmem | 0.0.30 | 10 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 24.901 | 0.596 | 0.263 | 3452121.000 | 0.6604 | 1.9381 |
 | longmemeval | xs-shared | langmem | 0.0.30 | 1 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 3.417 | 0.377 | 0.172 | 3456205.000 | 0.9708 | 2.3996 |
-| longmemeval | xs-shared | mem0 | 2.0.20 | 5 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 13.841 | 0.550 | 0.550 | 9824649.000 | 1.2661 | 2.6958 |
-| longmemeval | xs-shared | mem0 | 2.0.20 | 3 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 9.079 | 0.550 | 0.434 | 9855407.000 | 1.3399 | 3.2393 |
-| longmemeval | xs-shared | mem0 | 2.0.20 | 1 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 3.490 | 0.424 | 0.255 | 9845400.000 | 1.5299 | 3.8116 |
-| longmemeval | xs-shared | mem0 | 2.0.20 | 10 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 24.834 | 0.589 | 0.447 | 9835030.000 | 1.1709 | 2.4296 |
+| longmemeval | xs-shared | mem0 | 2.0.20 | 5 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 13.278 | 0.656 | 0.579 | 9975239.000 | 0.8190 | 2.0997 |
+| longmemeval | xs-shared | mem0 | 2.0.20 | 1 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 3.411 | 0.497 | 0.195 | 9951977.000 | 1.3511 | 3.0356 |
+| longmemeval | xs-shared | mem0 | 2.0.20 | 10 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 23.775 | 0.656 | 0.656 | 9957537.000 | 0.8366 | 1.9245 |
+| longmemeval | xs-shared | mem0 | 2.0.20 | 3 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 8.801 | 0.596 | 0.414 | 9928281.000 | 1.0562 | 2.9099 |
 | longmemeval | xs-shared | memos | 2.0.33 | 10 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 22.298 | 0.775 | 0.229 | 10826222.000 | 1.0177 | 2.4969 |
 | longmemeval | xs-shared | memos | 2.0.33 | 5 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 12.603 | 0.755 | 0.255 | 10831627.000 | 0.6419 | 1.6046 |
 | longmemeval | xs-shared | memos | 2.0.33 | 3 | anthropic:claude-haiku-5-5 | openai:text-embedding-3-small |  | anthropic:claude-haiku-5-5 | anthropic:claude-haiku-5-5 |  |  | 3 | 151 | 8.119 | 0.742 | 0.334 | 10827528.000 | 0.5827 | 1.7595 |
@@ -440,7 +440,7 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | hindsight | 1.0.0 | 0.750 | 0.250 | 0.662 |
 | memos | 2.0.33 | 0.804 | 0.196 | 0.642 |
 | everos | 1.4.2 | 0.795 | 0.205 | 0.583 |
-| mem0 | 2.0.20 | 0.616 | 0.384 | 0.570 |
+| mem0 | 2.0.20 | 0.636 | 0.364 | 0.583 |
 | fraise | 0.4.4 | 0.494 | 0.506 | 0.557 |
 | langmem | 0.0.30 | 0.538 | 0.462 | 0.517 |
 | cognee | 1.5.4 | 0.839 | 0.161 | 0.376 |
@@ -452,7 +452,7 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | hindsight | 1.0.0 | 0.275 | 0.725 | 0.338 |
 | memos | 2.0.33 | 0.259 | 0.741 | 0.358 |
 | everos | 1.4.2 | 0.286 | 0.714 | 0.417 |
-| mem0 | 2.0.20 | 0.169 | 0.831 | 0.430 |
+| mem0 | 2.0.20 | 0.302 | 0.698 | 0.417 |
 | fraise | 0.4.4 | 0.197 | 0.803 | 0.443 |
 | langmem | 0.0.30 | 0.205 | 0.795 | 0.483 |
 | cognee | 1.5.4 | 0.280 | 0.720 | 0.624 |
@@ -466,8 +466,8 @@ What the memory contributed, as one number. `lift` is the accuracy the memory ad
 | memos | 2.0.33 | 0.642 | 0.804 | 0.259 | 0.545 | 0.350 |
 | hindsight | 1.0.0 | 0.662 | 0.750 | 0.275 | 0.475 | 0.315 |
 | everos | 1.4.2 | 0.583 | 0.795 | 0.286 | 0.510 | 0.297 |
-| mem0 | 2.0.20 | 0.570 | 0.616 | 0.169 | 0.447 | 0.255 |
 | cognee | 1.5.4 | 0.376 | 0.839 | 0.280 | 0.560 | 0.210 |
+| mem0 | 2.0.20 | 0.583 | 0.636 | 0.302 | 0.335 | 0.195 |
 | langmem | 0.0.30 | 0.517 | 0.538 | 0.205 | 0.333 | 0.172 |
 | fraise | 0.4.4 | 0.557 | 0.494 | 0.197 | 0.297 | 0.165 |
 
@@ -504,8 +504,8 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | system | version | correct with evidence | wrong with evidence | found |
 | --- | --- | --- | --- | --- |
 | langmem | 0.0.30 | 0.597 | 0.403 | 0.854 |
+| mem0 | 2.0.20 | 0.667 | 0.333 | 0.854 |
 | hindsight | 1.0.0 | 0.780 | 0.220 | 0.841 |
-| mem0 | 2.0.20 | 0.640 | 0.360 | 0.828 |
 | memos | 2.0.33 | 0.815 | 0.185 | 0.821 |
 | everos | 1.4.2 | 0.813 | 0.187 | 0.815 |
 | fraise | 0.4.4 | 0.696 | 0.304 | 0.772 |
@@ -516,8 +516,8 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | system | version | correct without evidence | wrong without evidence | missed |
 | --- | --- | --- | --- | --- |
 | langmem | 0.0.30 | 0.045 | 0.955 | 0.146 |
+| mem0 | 2.0.20 | 0.182 | 0.818 | 0.146 |
 | hindsight | 1.0.0 | 0.333 | 0.667 | 0.159 |
-| mem0 | 2.0.20 | 0.115 | 0.885 | 0.172 |
 | memos | 2.0.33 | 0.407 | 0.593 | 0.179 |
 | everos | 1.4.2 | 0.321 | 0.679 | 0.185 |
 | fraise | 0.4.4 | 0.294 | 0.706 | 0.228 |
@@ -531,7 +531,7 @@ What the memory contributed, as one number. `lift` is the accuracy the memory ad
 | --- | --- | --- | --- | --- | --- | --- |
 | langmem | 0.0.30 | 0.854 | 0.597 | 0.045 | 0.551 | 0.471 |
 | cognee | 1.5.4 | 0.713 | 0.869 | 0.233 | 0.637 | 0.454 |
-| mem0 | 2.0.20 | 0.828 | 0.640 | 0.115 | 0.525 | 0.434 |
+| mem0 | 2.0.20 | 0.854 | 0.667 | 0.182 | 0.485 | 0.414 |
 | everos | 1.4.2 | 0.815 | 0.813 | 0.321 | 0.492 | 0.400 |
 | hindsight | 1.0.0 | 0.841 | 0.780 | 0.333 | 0.446 | 0.375 |
 | memos | 2.0.33 | 0.821 | 0.815 | 0.407 | 0.407 | 0.334 |
@@ -570,7 +570,7 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | system | version | correct with evidence | wrong with evidence | found |
 | --- | --- | --- | --- | --- |
 | langmem | 0.0.30 | 0.586 | 0.414 | 0.927 |
-| mem0 | 2.0.20 | 0.593 | 0.407 | 0.927 |
+| mem0 | 2.0.20 | 0.710 | 0.290 | 0.914 |
 | hindsight | 1.0.0 | 0.766 | 0.234 | 0.907 |
 | everos | 1.4.2 | 0.794 | 0.206 | 0.868 |
 | memos | 2.0.33 | 0.794 | 0.206 | 0.868 |
@@ -582,7 +582,7 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | system | version | correct without evidence | wrong without evidence | missed |
 | --- | --- | --- | --- | --- |
 | langmem | 0.0.30 | 0.182 | 0.818 | 0.073 |
-| mem0 | 2.0.20 | 0.000 | 1.000 | 0.073 |
+| mem0 | 2.0.20 | 0.077 | 0.923 | 0.086 |
 | hindsight | 1.0.0 | 0.429 | 0.571 | 0.093 |
 | everos | 1.4.2 | 0.300 | 0.700 | 0.132 |
 | memos | 2.0.33 | 0.500 | 0.500 | 0.132 |
@@ -595,7 +595,7 @@ What the memory contributed, as one number. `lift` is the accuracy the memory ad
 
 | system | version | found | correct with evidence | correct without evidence | gain | lift |
 | --- | --- | --- | --- | --- | --- | --- |
-| mem0 | 2.0.20 | 0.927 | 0.593 | 0.000 | 0.593 | 0.550 |
+| mem0 | 2.0.20 | 0.914 | 0.710 | 0.077 | 0.633 | 0.579 |
 | cognee | 1.5.4 | 0.795 | 0.900 | 0.258 | 0.642 | 0.510 |
 | everos | 1.4.2 | 0.868 | 0.794 | 0.300 | 0.494 | 0.428 |
 | langmem | 0.0.30 | 0.927 | 0.586 | 0.182 | 0.404 | 0.374 |
@@ -636,7 +636,7 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | system | version | correct with evidence | wrong with evidence | found |
 | --- | --- | --- | --- | --- |
 | langmem | 0.0.30 | 0.601 | 0.399 | 0.980 |
-| mem0 | 2.0.20 | 0.611 | 0.389 | 0.954 |
+| mem0 | 2.0.20 | 0.678 | 0.322 | 0.967 |
 | everos | 1.4.2 | 0.755 | 0.245 | 0.947 |
 | hindsight | 1.0.0 | 0.752 | 0.248 | 0.934 |
 | memos | 2.0.33 | 0.793 | 0.207 | 0.927 |
@@ -648,7 +648,7 @@ Who lost each question: the memory, or the agent it served. Each judged question
 | system | version | correct without evidence | wrong without evidence | missed |
 | --- | --- | --- | --- | --- |
 | langmem | 0.0.30 | 0.333 | 0.667 | 0.020 |
-| mem0 | 2.0.20 | 0.143 | 0.857 | 0.046 |
+| mem0 | 2.0.20 | 0.000 | 1.000 | 0.033 |
 | everos | 1.4.2 | 0.125 | 0.875 | 0.053 |
 | hindsight | 1.0.0 | 0.500 | 0.500 | 0.066 |
 | memos | 2.0.33 | 0.545 | 0.455 | 0.073 |
@@ -661,9 +661,9 @@ What the memory contributed, as one number. `lift` is the accuracy the memory ad
 
 | system | version | found | correct with evidence | correct without evidence | gain | lift |
 | --- | --- | --- | --- | --- | --- | --- |
+| mem0 | 2.0.20 | 0.967 | 0.678 | 0.000 | 0.678 | 0.656 |
 | everos | 1.4.2 | 0.947 | 0.755 | 0.125 | 0.630 | 0.597 |
 | cognee | 1.5.4 | 0.882 | 0.850 | 0.294 | 0.556 | 0.491 |
-| mem0 | 2.0.20 | 0.954 | 0.611 | 0.143 | 0.468 | 0.447 |
 | fraise | 0.4.4 | 0.913 | 0.825 | 0.385 | 0.440 | 0.402 |
 | langmem | 0.0.30 | 0.980 | 0.601 | 0.333 | 0.268 | 0.263 |
 | hindsight | 1.0.0 | 0.934 | 0.752 | 0.500 | 0.252 | 0.235 |
