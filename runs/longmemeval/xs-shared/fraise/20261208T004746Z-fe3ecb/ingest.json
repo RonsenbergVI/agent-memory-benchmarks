@@ -1,0 +1,236 @@
+[
+  {
+    "sample_id": "user_0",
+    "ingest_s": 1511.4926044679999,
+    "num_turns": 1315,
+    "num_sessions": 117,
+    "system_stats": {
+      "stored_facts": 1313,
+      "embedding_model": "openai:text-embedding-3-small"
+    },
+    "conversation_s": 169.283582496,
+    "token_usage": {
+      "llm_input_tokens": 3618791,
+      "llm_output_tokens": 126202,
+      "llm_calls": 1315,
+      "embedding_tokens": 346997,
+      "embedding_calls": 1315
+    }
+  },
+  {
+    "sample_id": "user_1",
+    "ingest_s": 1463.823549486,
+    "num_turns": 1205,
+    "num_sessions": 109,
+    "system_stats": {
+      "stored_facts": 1205,
+      "embedding_model": "openai:text-embedding-3-small"
+    },
+    "conversation_s": 137.55009689300005,
+    "token_usage": {
+      "llm_input_tokens": 3321324,
+      "llm_output_tokens": 132114,
+      "llm_calls": 1205,
+      "embedding_tokens": 318224,
+      "embedding_calls": 1205
+    }
+  },
+  {
+    "sample_id": "user_2",
+    "ingest_s": 1465.241848355,
+    "num_turns": 1226,
+    "num_sessions": 109,
+    "system_stats": {
+      "stored_facts": 1226,
+      "embedding_model": "openai:text-embedding-3-small"
+    },
+    "conversation_s": 147.5578137,
+    "token_usage": {
+      "llm_input_tokens": 3322812,
+      "llm_output_tokens": 128775,
+      "llm_calls": 1226,
+      "embedding_tokens": 314620,
+      "embedding_calls": 1226
+    }
+  },
+  {
+    "sample_id": "19b5f2b3_abs",
+    "ingest_s": 97.15037064600006,
+    "num_turns": 62,
+    "num_sessions": 6,
+    "system_stats": {
+      "stored_facts": 62,
+      "embedding_model": "openai:text-embedding-3-small"
+    },
+    "conversation_s": 3.635893216000113,
+    "token_usage": {
+      "llm_input_tokens": 149802,
+      "llm_output_tokens": 8053,
+      "llm_calls": 61,
+      "embedding_tokens": 14378,
+      "embedding_calls": 62
+    }
+  },
+  {
+    "sample_id": "29f2956b_abs",
+    "ingest_s": 101.21169709900005,
+    "num_turns": 66,
+    "num_sessions": 6,
+    "system_stats": {
+      "stored_facts": 66,
+      "embedding_model": "openai:text-embedding-3-small"
+    },
+    "conversation_s": 2.184113061000062,
+    "token_usage": {
+      "llm_input_tokens": 155883,
+      "llm_output_tokens": 8130,
+      "llm_calls": 65,
+      "embedding_tokens": 14083,
+      "embedding_calls": 66
+    }
+  },
+  {
+    "sample_id": "eeda8a6d_abs",
+    "ingest_s": 100.81011805699995,
+    "num_turns": 80,
+    "num_sessions": 7,
+    "system_stats": {
+      "stored_facts": 80,
+      "embedding_model": "openai:text-embedding-3-small"
+    },
+    "conversation_s": 5.380576861000009,
+    "token_usage": {
+      "llm_input_tokens": 209244,
+      "llm_output_tokens": 10387,
+      "llm_calls": 80,
+      "embedding_tokens": 19366,
+      "embedding_calls": 80
+    }
+  },
+  {
+    "sample_id": "edced276_abs",
+    "ingest_s": 111.46764237800016,
+    "num_turns": 100,
+    "num_sessions": 7,
+    "system_stats": {
+      "stored_facts": 99,
+      "embedding_model": "openai:text-embedding-3-small"
+    },
+    "conversation_s": 5.834904960999893,
+    "token_usage": {
+      "llm_input_tokens": 213612,
+      "llm_output_tokens": 8979,
+      "llm_calls": 100,
+      "embedding_tokens": 17534,
+      "embedding_calls": 100
+    }
+  },
+  {
+    "sample_id": "ba358f49_abs",
+    "ingest_s": 84.38738431299998,
+    "num_turns": 76,
+    "num_sessions": 7,
+    "system_stats": {
+      "stored_facts": 76,
+      "embedding_model": "openai:text-embedding-3-small"
+    },
+    "conversation_s": 5.193721353000001,
+    "token_usage": {
+      "llm_input_tokens": 176484,
+      "llm_output_tokens": 7448,
+      "llm_calls": 76,
+      "embedding_tokens": 17001,
+      "embedding_calls": 76
+    }
+  },
+  {
+    "sample_id": "09ba9854_abs",
+    "ingest_s": 68.72587648300009,
+    "num_turns": 66,
+    "num_sessions": 7,
+    "system_stats": {
+      "stored_facts": 66,
+      "embedding_model": "openai:text-embedding-3-small"
+    },
+    "conversation_s": 3.5038722560000224,
+    "token_usage": {
+      "llm_input_tokens": 147875,
+      "llm_output_tokens": 5431,
+      "llm_calls": 66,
+      "embedding_tokens": 14404,
+      "embedding_calls": 66
+    }
+  },
+  {
+    "sample_id": "gpt4_93159ced_abs",
+    "ingest_s": 75.60636039399992,
+    "num_turns": 74,
+    "num_sessions": 7,
+    "system_stats": {
+      "stored_facts": 74,
+      "embedding_model": "openai:text-embedding-3-small"
+    },
+    "conversation_s": 4.696506605999957,
+    "token_usage": {
+      "llm_input_tokens": 183529,
+      "llm_output_tokens": 5518,
+      "llm_calls": 74,
+      "embedding_tokens": 17704,
+      "embedding_calls": 74
+    }
+  },
+  {
+    "sample_id": "gpt4_fe651585_abs",
+    "ingest_s": 88.30554935700002,
+    "num_turns": 83,
+    "num_sessions": 7,
+    "system_stats": {
+      "stored_facts": 83,
+      "embedding_model": "openai:text-embedding-3-small"
+    },
+    "conversation_s": 7.167529848999948,
+    "token_usage": {
+      "llm_input_tokens": 199871,
+      "llm_output_tokens": 7549,
+      "llm_calls": 83,
+      "embedding_tokens": 18749,
+      "embedding_calls": 83
+    }
+  },
+  {
+    "sample_id": "2698e78f_abs",
+    "ingest_s": 79.89015349900001,
+    "num_turns": 74,
+    "num_sessions": 7,
+    "system_stats": {
+      "stored_facts": 74,
+      "embedding_model": "openai:text-embedding-3-small"
+    },
+    "conversation_s": 2.56366970199997,
+    "token_usage": {
+      "llm_input_tokens": 155912,
+      "llm_output_tokens": 6683,
+      "llm_calls": 74,
+      "embedding_tokens": 13524,
+      "embedding_calls": 74
+    }
+  },
+  {
+    "sample_id": "0ddfec37_abs",
+    "ingest_s": 82.2824926259998,
+    "num_turns": 62,
+    "num_sessions": 7,
+    "system_stats": {
+      "stored_facts": 62,
+      "embedding_model": "openai:text-embedding-3-small"
+    },
+    "conversation_s": 3.1977281139998013,
+    "token_usage": {
+      "llm_input_tokens": 184842,
+      "llm_output_tokens": 9761,
+      "llm_calls": 62,
+      "embedding_tokens": 19330,
+      "embedding_calls": 62
+    }
+  }
+]
