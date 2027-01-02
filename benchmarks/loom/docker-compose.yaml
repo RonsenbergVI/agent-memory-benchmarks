@@ -1,0 +1,78 @@
+services:
+  loom:
+    build:
+      context: ../..
+      dockerfile: benchmarks/loom/server.Dockerfile
+      args:
+        LOOM_VERSION: "1.5.0"
+    image: amb-loom-server
+    env_file:
+      - path: ../../.env
+        required: false
+    environment:
+      # extraction runs inside this server, so the model is its configuration,
+      # not the adapter's: set LOOM_LLM_PROVIDER/MODEL for `up`/`run` to change
+      # it (the benchmark service reads the same values, and refuses an --llm
+      # that disagrees). An anthropic provider reads ANTHROPIC_API_KEY.
+      - LOOM_LLM_PROVIDER=${LOOM_LLM_PROVIDER:-openai}
+      - LOOM_LLM_MODEL=${LOOM_LLM_MODEL:-gpt-5-mini}
+      # OpenAI embeddings, matching the rest of the comparison. Changing the
+      # embedder against a store that already holds vectors needs `down -v`.
+      - LOOM_EMBEDDING_PROVIDER=openai
+      - LOOM_EMBEDDING_MODEL=${LOOM_EMBEDDING_MODEL:-text-embedding-3-small}
+      - LOOM_EMBEDDING_DIM=1536
+      # a fake provider or a keyless LLM shows as degraded in /v1/health
+      # instead of quietly extracting nothing
+      - LOOM_REQUIRE_REAL_PROVIDERS=true
+      # one local caller and no published port: no tokens
+      - LOOM_IDENTITY_PROVIDER=single-user
+      - LOOM_AUTH_REQUIRED=false
+      - LOOM_ADOPTION_TELEMETRY_ENABLED=false
+      - ${OPENAI_API_KEY:+OPENAI_API_KEY=}${OPENAI_API_KEY:-_AMB_UNSET_OPENAI=1}
+      - ${ANTHROPIC_API_KEY:+ANTHROPIC_API_KEY=}${ANTHROPIC_API_KEY:-_AMB_UNSET_ANTHROPIC=1}
+    volumes:
+      - loom-data:/data
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:7777/v1/health/ready',timeout=3).status==200 else 1)",
+        ]
+      interval: 5s
+      timeout: 5s
+      # the first boot applies the schema before it serves
+      start_period: 300s
+      retries: 60
+
+  benchmark:
+    build:
+      context: ../..
+      dockerfile: benchmarks/loom/Dockerfile
+    image: amb-loom
+    depends_on:
+      loom:
+        condition: service_healthy
+    # Lite listens on loopback only: share the server's network namespace
+    network_mode: "service:loom"
+    env_file:
+      - path: ../../.env
+        required: false
+    environment:
+      - LOOM_BASE_URL=http://127.0.0.1:7777
+      # recorded in the run's identity: the models are the server's, and
+      # two differently-configured servers are different experiments
+      - LOOM_LLM_PROVIDER=${LOOM_LLM_PROVIDER:-openai}
+      - LOOM_LLM_MODEL=${LOOM_LLM_MODEL:-gpt-5-mini}
+      - LOOM_EMBEDDING_MODEL=${LOOM_EMBEDDING_MODEL:-text-embedding-3-small}
+      - ${OPENAI_API_KEY:+OPENAI_API_KEY=}${OPENAI_API_KEY:-_AMB_UNSET_OPENAI=1}
+      - ${ANTHROPIC_API_KEY:+ANTHROPIC_API_KEY=}${ANTHROPIC_API_KEY:-_AMB_UNSET_ANTHROPIC=1}
+      - ${HF_TOKEN:+HF_TOKEN=}${HF_TOKEN:-_AMB_UNSET_HF=1}
+    command: run --system loom --dataset locomo --model anthropic:claude-haiku-5-5
+    volumes:
+      - ../../.data:/amb/.data
+      - ../../runs:/amb/runs
+
+volumes:
+  loom-data:

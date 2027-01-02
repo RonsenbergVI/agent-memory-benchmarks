@@ -140,6 +140,7 @@ The methodology is settled and the first results are pending. Every run is agent
 | Cognee | [topoteretes/cognee](https://github.com/topoteretes/cognee) | Apache-2.0 | Embedded knowledge graph | [RESULTS.md](RESULTS.md) |
 | LangMem | [langchain-ai/langmem](https://github.com/langchain-ai/langmem) | MIT | LLM extraction over a LangGraph store | [RESULTS.md](RESULTS.md) |
 | MemOS (MemTensor) | [MemTensor/MemOS](https://github.com/MemTensor/MemOS) | Apache-2.0 | MemCube of extracted memories, held as a graph | [RESULTS.md](RESULTS.md) |
+| ClickHouse Loom | [ClickHouse/loom](https://github.com/ClickHouse/loom) | Apache-2.0 | LLM-extracted facts in ClickHouse, hybrid search | [RESULTS.md](RESULTS.md) |
 
 ## Methodology
 
