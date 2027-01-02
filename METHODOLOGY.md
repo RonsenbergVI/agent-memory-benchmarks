@@ -167,6 +167,7 @@ Every model id has one format, `provider:name` — the pydantic-ai one. `--llm` 
 | mem0, graphiti, langmem | openai, anthropic | the SDK's own anthropic provider | openai |
 | cognee | openai, anthropic | its own litellm path | openai |
 | hindsight | openai, anthropic | the server's own provider, configured by compose | openai |
+| loom | openai, anthropic | the server's own provider, configured by compose | openai |
 | fraise | openai, anthropic | `src/extractor.py`: fraise's `Extractor` interface with the SDK's own prompt and schema (the SDK ships only OpenAI's) | openai |
 | memos | openai, anthropic | an `AnthropicLLM` behind MemOS's LLM interface, in the `openai` backend's slot (as the reasoning accommodation already was) | openai |
 | everos | openai, anthropic | a client satisfying everalgo's structural `LLMClient` protocol, in EverOS's process-wide LLM slots | openai |
@@ -241,7 +242,7 @@ The practical consequence: **LoCoMo, LongMemEval `oracle` and `xs-shared` are wh
 
 ### Persistent stores
 
-Each database-backed integration keeps its data in a named Docker volume (`qdrant-storage` for mem0, `neo4j-data`/`neo4j-logs` for graphiti, `memos-neo4j-data`/`memos-neo4j-logs`, and `cognee-pgdata`, `hindsight-pgdata`, `langmem-pgdata`), so a store survives `docker compose ... down` and a crashed or interrupted run does not throw away the ingestion you already paid for. To start from an empty store:
+Each database-backed integration keeps its data in a named Docker volume (`qdrant-storage` for mem0, `neo4j-data`/`neo4j-logs` for graphiti, `memos-neo4j-data`/`memos-neo4j-logs`, and `cognee-pgdata`, `hindsight-pgdata`, `langmem-pgdata`, `loom-data`), so a store survives `docker compose ... down` and a crashed or interrupted run does not throw away the ingestion you already paid for. To start from an empty store:
 
 ```bash
 docker compose -f benchmarks/mem0/docker-compose.yaml down -v   # -v drops the volume

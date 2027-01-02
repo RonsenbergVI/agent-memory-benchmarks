@@ -158,6 +158,19 @@
           "jsonpath": "$.package[?(@.name.value=='langmem-benchmark')].version"
         }
       ]
+    },
+    "benchmarks/loom": {
+      "release-type": "python",
+      "component": "loom",
+      "tag-separator": "/",
+      "versioning": "always-bump-minor",
+      "extra-files": [
+        {
+          "type": "toml",
+          "path": "/uv.lock",
+          "jsonpath": "$.package[?(@.name.value=='loom-benchmark')].version"
+        }
+      ]
     }
   }
 }

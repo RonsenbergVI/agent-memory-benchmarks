@@ -31,6 +31,11 @@ memory:langmem:
       - any-glob-to-any-file:
           - benchmarks/langmem/**
 
+memory:loom:
+  - changed-files:
+      - any-glob-to-any-file:
+          - benchmarks/loom/**
+
 memory:mem0:
   - changed-files:
       - any-glob-to-any-file:
